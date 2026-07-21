@@ -1,0 +1,17 @@
+# Tokens & secrets - never commit credentials
+.env
+*.token
+
+# Generated outputs (reproducible from the scripts)
+output/
+jao_auction_results.csv
+jao_auctions_raw.json
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
